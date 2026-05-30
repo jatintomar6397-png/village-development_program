@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jatin Thakur | Community Program & Village Development</title>
+    <meta name="description" content="Official platform for Jatin Thakur's community initiative. Register for programs, explore benefits, read terms, and view the list of supported villages.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Gradient Glows -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <span class="logo-init">JT</span>
+            </div>
+            <div class="nav-middle">
+                <h1 class="brand-name">Jatin Thakur</h1>
+            </div>
+            <div class="nav-right">
+                <button class="btn btn-secondary nav-login-btn" id="open-auth-modal">Login / Signup</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <span class="hero-subtitle">Community Initiative & Development Program</span>
+            <h2 class="hero-title">Empowering Villages,<br>Building Tomorrow</h2>
+            <p class="hero-description">
+                Join our mission to uplift rural communities through education, sustainable infrastructure, healthcare access, and localized economic opportunities. Explore our programs and get involved today.
+            </p>
+            <div class="hero-actions">
+                <a href="#register" class="btn btn-primary">Get Started</a>
+                <a href="#villages" class="btn btn-outline">Explore Villages</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Navigation / Option Selection Cards -->
+    <section class="options-nav-section">
+        <div class="section-container">
+            <div class="options-grid">
+                <a href="#register" class="option-card">
+                    <div class="option-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M18 7.5v3m0 0v3m0-3h3m-3 0h-3m-2.25-4.125a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0ZM3 19.235v-.11a6.375 6.375 0 0 1 12.75 0v.109A12.318 12.318 0 0 1 9.374 21c-2.331 0-4.512-.645-6.374-1.766Z" />
+                        </svg>
+                    </div>
+                    <h3>Register in Program</h3>
+                    <p>Apply to participate in the village development initiatives and training bootcamps.</p>
+                    <span class="option-link-arrow">Learn more &rarr;</span>
+                </a>
+
+                <a href="#benefits" class="option-card">
+                    <div class="option-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z" />
+                        </svg>
+                    </div>
+                    <h3>Benefits</h3>
+                    <p>Discover the benefits of the program, including funding support, mentorship, and resources.</p>
+                    <span class="option-link-arrow">Learn more &rarr;</span>
+                </a>
+
+                <a href="#terms" class="option-card">
+                    <div class="option-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />
+                        </svg>
+                    </div>
+                    <h3>Terms & Conditions</h3>
+                    <p>Read about the terms, eligibility requirements, and structural policies of participation.</p>
+                    <span class="option-link-arrow">Learn more &rarr;</span>
+                </a>
+
+                <a href="#villages" class="option-card">
+                    <div class="option-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" />
+                        </svg>
+                    </div>
+                    <h3>See Villages List</h3>
+                    <p>Explore the active villages, ongoing projects, populations, and program coverage areas.</p>
+                    <span class="option-link-arrow">Learn more &rarr;</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 1: Register in Program -->
+    <section id="register" class="section register-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">01. Enlistment</span>
+                <h2>Register in Program</h2>
+                <div class="divider"></div>
+                <p class="section-subtitle">Take the first step to bring change to your village. Complete the enrollment form below, and our team will get in touch for assessment.</p>
+            </div>
+
+            <div class="register-card glass-card">
+                <form id="registration-form" class="custom-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="reg-name">Full Name</label>
+                            <input type="text" id="reg-name" required placeholder="e.g. Rahul Sharma">
+                            <span class="error-msg" id="name-error">Please enter your name</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="reg-email">Email Address</label>
+                            <input type="email" id="reg-email" required placeholder="e.g. rahul@example.com">
+                            <span class="error-msg" id="email-error">Please enter a valid email address</span>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="reg-phone">Phone Number</label>
+                            <input type="tel" id="reg-phone" required placeholder="e.g. +91 9876543210">
+                            <span class="error-msg" id="phone-error">Please enter a valid 10-digit number</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="reg-village">Your Village</label>
+                            <input type="text" id="reg-village" required placeholder="e.g. Kasol">
+                            <span class="error-msg" id="village-error">Please enter your village name</span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-role">Role / Purpose of Joining</label>
+                        <select id="reg-role" required>
+                            <option value="" disabled selected>Select your participation type</option>
+                            <option value="volunteer">Volunteer / Community Leader</option>
+                            <option value="beneficiary">Village Representative (Request Support)</option>
+                            <option value="partner">Corporate Partner / NGO Sponsor</option>
+                            <option value="donor">Individual Donor</option>
+                        </select>
+                        <span class="error-msg" id="role-error">Please select a role</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-message">Brief Proposal / How can we help?</label>
+                        <textarea id="reg-message" rows="4" placeholder="Briefly describe the challenges in your village or how you wish to contribute..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Submit Application</button>
+                    <div class="success-message" id="reg-success">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="success-icon">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                        </svg>
+                        Your registration has been submitted successfully! We will contact you soon.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Benefits -->
+    <section id="benefits" class="section benefits-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">02. Opportunities</span>
+                <h2>Program Benefits</h2>
+                <div class="divider"></div>
+                <p class="section-subtitle">Discover the impactful benefits of collaborating with Jatin Thakur's community initiative, designed to provide support, infrastructure, and empowerment.</p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card glass-card">
+                    <div class="benefit-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0 0 12 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75Z" />
+                        </svg>
+                    </div>
+                    <h3>Infrastructure Development</h3>
+                    <p>Access to modern resources, clean drinking water systems, solar streetlights, and improved village connectivity pathways.</p>
+                </div>
+
+                <div class="benefit-card glass-card">
+                    <div class="benefit-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.9c4.956 0 9.31-3.224 10.886-7.756a48.637 48.637 0 0 1-12.085-1.477m-8.544-1.52c.28-.962.632-1.9 1.055-2.822a48.777 48.777 0 0 1 12.085-1.477c.43.921.782 1.86 1.055 2.822m-14.195 0c-.309.151-.612.316-.91.495m12.42-3.137a4.902 4.902 0 0 1 1.076-.025m-2.177 3.162A48.007 48.007 0 0 1 12 11.25c-2.478 0-4.885-.186-7.235-.547m14.47 0c.298-.179.601-.344.91-.495m-1.243-3.137a4.902 4.902 0 0 0-1.076-.025m-7.23 3.254a48.436 48.436 0 0 0-1.056-2.822M12 3a48.394 48.394 0 0 0-4.945 2.084M12 3c1.786 0 3.518.188 5.197.547a48.007 48.007 0 0 1 1.022 2.784M12 3a48.394 48.394 0 0 1 4.945 2.084M3.75 19.5h16.5M12 2.25V3m0 18v.75" />
+                        </svg>
+                    </div>
+                    <h3>Educational Scholarships</h3>
+                    <p>Financial grants, libraries, digital learning kits, and career coaching workshops for deserving students in registered villages.</p>
+                </div>
+
+                <div class="benefit-card glass-card">
+                    <div class="benefit-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 7.5h1.5m-1.5 3h1.5m-7.5 3h7.5m-7.5 3h7.5m3-9h3.375c.621 0 1.125.504 1.125 1.125V18a2.25 2.25 0 0 1-2.25 2.25M16.5 7.5V18a2.25 2.25 0 0 0 2.25 2.25M16.5 7.5V4.875c0-.621-.504-1.125-1.125-1.125H4.125C3.504 3.75 3 4.254 3 4.875V18a2.25 2.25 0 0 0 2.25 2.25h13.5M6 7.5h3v3H6v-3Z" />
+                        </svg>
+                    </div>
+                    <h3>Healthcare & Wellness</h3>
+                    <p>Free seasonal medical camps, mobile clinics, basic diagnostic tools, and emergency health support pipelines.</p>
+                </div>
+
+                <div class="benefit-card glass-card">
+                    <div class="benefit-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m0-18 4 4m-4-4L8 4m8 10H8m8 3H8" />
+                        </svg>
+                    </div>
+                    <h3>Economic Growth</h3>
+                    <p>Skill development program for local youth, support for farmers via organic methods, and market linkage for village artisans.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Terms and Conditions -->
+    <section id="terms" class="section terms-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">03. Guidelines</span>
+                <h2>Terms &amp; Conditions</h2>
+                <div class="divider"></div>
+                <p class="section-subtitle">Please read the terms and operational conditions for applying to and participating in the village development initiatives.</p>
+            </div>
+
+            <div class="terms-card glass-card">
+                <div class="accordion-item active">
+                    <button class="accordion-header">
+                        <span>1. Eligibility & Scope of Program</span>
+                        <svg class="accordion-arrow" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" /></svg>
+                    </button>
+                    <div class="accordion-content">
+                        <p>This program is exclusively dedicated to the social and infrastructural development of rural villages in the region. Registration is open to village authorities, certified local leaders, student groups, and general volunteers. The project team reserves the right to determine which villages are prioritized based on objective criteria such as basic resources gap analysis, population needs, and geographical accessibility.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>2. Participant Code of Conduct</span>
+                        <svg class="accordion-arrow" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" /></svg>
+                    </button>
+                    <div class="accordion-content">
+                        <p>All registered volunteers and partners must conduct themselves with utmost integrity and respect for the local community's culture, heritage, and traditions. We uphold a zero-tolerance policy against discrimination, exploitation, or the misuse of resources allocated for public welfare. Any breach of this code will lead to immediate termination from the program.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>3. Allocation of Resources and Grants</span>
+                        <svg class="accordion-arrow" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" /></svg>
+                    </button>
+                    <div class="accordion-content">
+                        <p>All developmental grants, scholarship funds, healthcare kits, and infrastructure raw materials are audited. Funds are never distributed directly to individuals but are allocated to specific community projects through transparent vendor selection and village council (Gram Panchayat) coordination. Periodic financial and operational audits are published to ensure accountability.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>4. Modification of Terms</span>
+                        <svg class="accordion-arrow" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" /></svg>
+                    </button>
+                    <div class="accordion-content">
+                        <p>The program management, led by Jatin Thakur, reserves the right to modify these guidelines, timelines, and operational details at any time to adapt to governmental policy changes, environmental factors, or emergency scenarios (such as natural disasters or pandemics). Registered members will be informed of critical changes via email or direct SMS notifications.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: See Villages List -->
+    <section id="villages" class="section villages-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">04. Directory</span>
+                <h2>Active Villages List</h2>
+                <div class="divider"></div>
+                <p class="section-subtitle">Browse through the list of villages that are currently registered or receiving support under Jatin Thakur's rural development program.</p>
+            </div>
+
+            <!-- Villages Interactive Control Panel -->
+            <div class="villages-control glass-card">
+                <div class="search-box">
+                    <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.603 10.602Z" />
+                    </svg>
+                    <input type="text" id="village-search" placeholder="Search by village name or district...">
+                </div>
+                <div class="filter-pills">
+                    <button class="pill active" data-filter="all">All Statuses</button>
+                    <button class="pill" data-filter="Completed">Completed</button>
+                    <button class="pill" data-filter="In Progress">In Progress</button>
+                    <button class="pill" data-filter="Under Assessment">Under Assessment</button>
+                </div>
+            </div>
+
+            <!-- Villages Grid -->
+            <div class="villages-grid" id="villages-container">
+                <div class="village-item-card glass-card" data-status="Completed">
+                    <div class="village-header">
+                        <h3>Lakhan</h3>
+                        <span class="status-badge status-completed">Completed</span>
+                    </div>
+                    <div class="village-details">
+                        <div class="detail-row"><span>District:</span> <strong>Hapur</strong></div>
+                        <div class="detail-row"><span>Population:</span> <strong>~1,500</strong></div>
+                        <div class="detail-row"><span>Focus Area:</span> <strong>Clean Drinking Water</strong></div>
+                    </div>
+                </div>
+
+                <div class="village-item-card glass-card" data-status="In Progress">
+                    <div class="village-header">
+                        <h3>Hindalpur</h3>
+                        <span class="status-badge status-progress">In Progress</span>
+                    </div>
+                    <div class="village-details">
+                        <div class="detail-row"><span>District:</span> <strong>Hapur</strong></div>
+                        <div class="detail-row"><span>Population:</span> <strong>~2,200</strong></div>
+                        <div class="detail-row"><span>Focus Area:</span> <strong>Primary Education</strong></div>
+                    </div>
+                </div>
+
+                <div class="village-item-card glass-card" data-status="Completed">
+                    <div class="village-header">
+                        <h3>Galand</h3>
+                        <span class="status-badge status-completed">Completed</span>
+                    </div>
+                    <div class="village-details">
+                        <div class="detail-row"><span>District:</span> <strong>Hapur</strong></div>
+                        <div class="detail-row"><span>Population:</span> <strong>~3,100</strong></div>
+                        <div class="detail-row"><span>Focus Area:</span> <strong>Waste Mgmt &amp; Solar</strong></div>
+                    </div>
+                </div>
+
+                <div class="village-item-card glass-card" data-status="Completed">
+                    <div class="village-header">
+                        <h3>Bhowapur</h3>
+                        <span class="status-badge status-completed">Completed</span>
+                    </div>
+                    <div class="village-details">
+                        <div class="detail-row"><span>District:</span> <strong>Ghaziabad</strong></div>
+                        <div class="detail-row"><span>Population:</span> <strong>~4,500</strong></div>
+                        <div class="detail-row"><span>Focus Area:</span> <strong>Sanitation Infrastructure</strong></div>
+                    </div>
+                </div>
+
+                <div class="village-item-card glass-card" data-status="In Progress">
+                    <div class="village-header">
+                        <h3>Chijjarsi</h3>
+                        <span class="status-badge status-progress">In Progress</span>
+                    </div>
+                    <div class="village-details">
+                        <div class="detail-row"><span>District:</span> <strong>Ghaziabad</strong></div>
+                        <div class="detail-row"><span>Population:</span> <strong>~6,200</strong></div>
+                        <div class="detail-row"><span>Focus Area:</span> <strong>Digital Library</strong></div>
+                    </div>
+                </div>
+
+                <div class="village-item-card glass-card" data-status="Under Assessment">
+                    <div class="village-header">
+                        <h3>Sapnawat</h3>
+                        <span class="status-badge status-assessment">Under Assessment</span>
+                    </div>
+                    <div class="village-details">
+                        <div class="detail-row"><span>District:</span> <strong>Hapur</strong></div>
+                        <div class="detail-row"><span>Population:</span> <strong>~3,800</strong></div>
+                        <div class="detail-row"><span>Focus Area:</span> <strong>Healthcare Access</strong></div>
+                    </div>
+                </div>
+
+                <div class="village-item-card glass-card" data-status="Completed">
+                    <div class="village-header">
+                        <h3>Basatpur</h3>
+                        <span class="status-badge status-completed">Completed</span>
+                    </div>
+                    <div class="village-details">
+                        <div class="detail-row"><span>District:</span> <strong>Hapur</strong></div>
+                        <div class="detail-row"><span>Population:</span> <strong>~1,100</strong></div>
+                        <div class="detail-row"><span>Focus Area:</span> <strong>Solar Streetlights</strong></div>
+                    </div>
+                </div>
+
+                <div class="village-item-card glass-card" data-status="Under Assessment">
+                    <div class="village-header">
+                        <h3>Masota</h3>
+                        <span class="status-badge status-assessment">Under Assessment</span>
+                    </div>
+                    <div class="village-details">
+                        <div class="detail-row"><span>District:</span> <strong>Hapur</strong></div>
+                        <div class="detail-row"><span>Population:</span> <strong>~900</strong></div>
+                        <div class="detail-row"><span>Focus Area:</span> <strong>Clean Drinking Water</strong></div>
+                    </div>
+                </div>
+
+                <div class="village-item-card glass-card" data-status="In Progress">
+                    <div class="village-header">
+                        <h3>Khera</h3>
+                        <span class="status-badge status-progress">In Progress</span>
+                    </div>
+                    <div class="village-details">
+                        <div class="detail-row"><span>District:</span> <strong>Meerut</strong></div>
+                        <div class="detail-row"><span>Population:</span> <strong>~2,400</strong></div>
+                        <div class="detail-row"><span>Focus Area:</span> <strong>Youth Skill Center</strong></div>
+                    </div>
+                </div>
+
+                <div class="village-item-card glass-card" data-status="Completed">
+                    <div class="village-header">
+                        <h3>Anwarpur</h3>
+                        <span class="status-badge status-completed">Completed</span>
+                    </div>
+                    <div class="village-details">
+                        <div class="detail-row"><span>District:</span> <strong>Hapur</strong></div>
+                        <div class="detail-row"><span>Population:</span> <strong>~1,700</strong></div>
+                        <div class="detail-row"><span>Focus Area:</span> <strong>Primary Education</strong></div>
+                    </div>
+                </div>
+
+                <div class="village-item-card glass-card" data-status="Under Assessment">
+                    <div class="village-header">
+                        <h3>Atrolli</h3>
+                        <span class="status-badge status-assessment">Under Assessment</span>
+                    </div>
+                    <div class="village-details">
+                        <div class="detail-row"><span>District:</span> <strong>Hapur</strong></div>
+                        <div class="detail-row"><span>Population:</span> <strong>~1,300</strong></div>
+                        <div class="detail-row"><span>Focus Area:</span> <strong>Crop Irrigation</strong></div>
+                    </div>
+                </div>
+
+                <div class="village-item-card glass-card" data-status="In Progress">
+                    <div class="village-header">
+                        <h3>Sikhera</h3>
+                        <span class="status-badge status-progress">In Progress</span>
+                    </div>
+                    <div class="village-details">
+                        <div class="detail-row"><span>District:</span> <strong>Hapur</strong></div>
+                        <div class="detail-row"><span>Population:</span> <strong>~2,800</strong></div>
+                        <div class="detail-row"><span>Focus Area:</span> <strong>Renewable Energy Grid</strong></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <span class="footer-brand">JT</span>
+                <p>&copy; 2026 Jatin Thakur Community Initiative. All rights reserved.</p>
+            </div>
+            <div class="footer-right">
+                <!-- Instagram button specified by the user -->
+                <a href="https://www.instagram.com/jatin_thakur_058/?utm_source=ig_web_button_share_sheet" target="_blank" rel="noopener noreferrer" class="btn btn-instagram">
+                    <svg class="instagram-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    Follow on Instagram
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Auth Modal (Login / Signup) -->
+    <div class="modal-overlay" id="auth-modal">
+        <div class="modal-content glass-card">
+            <button class="modal-close" id="close-auth-modal">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+                </svg>
+            </button>
+            
+            <div class="modal-tabs">
+                <button class="modal-tab active" id="tab-login">Login</button>
+                <button class="modal-tab" id="tab-signup">Signup</button>
+            </div>
+
+            <!-- Login Form -->
+            <form id="login-form" class="modal-form active">
+                <div class="form-group">
+                    <label for="login-email">Email Address</label>
+                    <input type="email" id="login-email" required placeholder="your.email@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" required placeholder="••••••••">
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Log In</button>
+                <p class="form-switch">Don't have an account? <span id="switch-to-signup">Sign up here</span></p>
+            </form>
+
+            <!-- Signup Form -->
+            <form id="signup-form" class="modal-form">
+                <div class="form-group">
+                    <label for="signup-name">Full Name</label>
+                    <input type="text" id="signup-name" required placeholder="Rahul Sharma">
+                </div>
+                <div class="form-group">
+                    <label for="signup-email">Email Address</label>
+                    <input type="email" id="signup-email" required placeholder="your.email@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="signup-password">Password</label>
+                    <input type="password" id="signup-password" required placeholder="Min 8 characters">
+                </div>
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="signup-agree" required>
+                    <label for="signup-agree">I agree to the <a href="#terms" id="modal-terms-link">Terms and Conditions</a></label>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+                <p class="form-switch">Already have an account? <span id="switch-to-login">Log in here</span></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Main JavaScript File -->
+    <script src="app.js"></script>
+</body>
+</html>
